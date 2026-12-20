@@ -10,7 +10,7 @@ export const siteConfig = {
     github: "https://github.com/HUSSEIN0550",
   },
   aboutMe:
-    "I am a Computer Engineer and AI Application Developer passionate about building intelligent, full-stack web solutions. A graduate of Kütahya Dumlupınar University, I specialize in integrating Large Language Models (LLMs) into responsive web applications using Python, FastAPI, and modern frontend technologies.From automated customer support systems to AI-powered productivity tools, I enjoy transforming raw AI models into practical, high-performance products. I am constantly exploring new advancements in Generative AI and NLP to build software that is both smart and intuitive.",
+    "I am a Computer Engineer and AI Application Developer passionate about building intelligent, full-stack web solutions. A graduate of Kütahya Dumlupınar University, I specialize in integrating Large Language Models (LLMs) into responsive web applications using Python, FastAPI, and modern frontend technologies. From automated customer support systems to AI-powered productivity tools, I enjoy transforming raw AI models into practical, high-performance products. I am constantly exploring new advancements in Generative AI and NLP to build software that is both smart and intuitive. I also build computer vision applications with Python and OpenCV. My latest project, Smart Traffic Intelligence, combines vehicle tracking with an interactive dashboard to help users explore traffic patterns and congestion.",
   skills: ["Generative AI & LLMs", "CSS", "FastAPI", "Python", "HTML", "Computer Hardware"],
   projects: [
     {
@@ -41,6 +41,7 @@ export const siteConfig = {
       title: "Software & Game Developer",
       dateRange: "May 2022 - Present",
       bullets: [
+        "Built a computer vision pipeline with OpenCV, YOLO11s, and BoT-SORT to detect and track vehicles in recorded traffic footage. Developed a Streamlit dashboard to visualize vehicle counts, congestion alerts, and traffic patterns on a map.",
         "Designed and developed full-stack web applications and AI-powered platforms using Python, FastAPI, JavaScript, and modern CSS frameworks.",
         "Developed interactive 3D games using the Unity engine and C#, focusing on game mechanics, physics, and user experience.",
         "Built cross-platform desktop interfaces and software applications using C# with clean, responsive UI designs.",
