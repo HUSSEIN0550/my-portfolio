@@ -34,13 +34,6 @@ export const siteConfig = {
       link: "https://lnkd.in/p/dsMNHrsB",
       skills: ["Python", "JavaScript", "FastAPI", "Llama 3",],
     },
-    {
-      name: "wwwwwwwwwwww",
-      description:
-        "wwwwwwwwwwwwwwwwwww",
-      link: "https://extensionkit.io/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
-    },
   ],
   experience: [
     {
@@ -63,16 +56,6 @@ export const siteConfig = {
         "Assisted the technical team in preparing workstations and ensuring optimal system performance for end-users.",
       ],
     },
-    {
-      company: "wwwwwwwwww",
-      title: "wwwwwwwwwwwwww",
-      dateRange: "Aug 2018 - May 2020",
-      bullets: [
-        "wwwwwwwwwww",
-        "wwwwwwwwwwwwwwwwww",
-        "wwwwwwwwwwwwwwwwwwwww",
-      ],
-    },
   ],
   education: [
     {
@@ -90,8 +73,6 @@ export const siteConfig = {
       dateRange: "Graduated 2020",
       achievements: [
         "Completed secondary education with a strong foundation in Mathematics and Physics",
-        "wwwwwwwwwwwwww",
-        "wwwwwwwwwwwwww",
       ],
     },
   ],
