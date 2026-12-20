@@ -14,6 +14,13 @@ export const siteConfig = {
   skills: ["Generative AI & LLMs", "CSS", "FastAPI", "Python", "HTML", "Computer Hardware"],
   projects: [
     {
+      name: "Smart Traffic Intelligence",
+      description:
+        "A Streamlit dashboard that counts vehicles as they cross a virtual line in recorded traffic footage. OpenCV reads the video, YOLO11s detects vehicles, and BoT-SORT tracks them across frames.",
+      link: "https://github.com/HUSSEIN0550/smart-traffic-intelligence",
+      skills: ["Python", "OpenCV", "YOLO11s", "BoT-SORT", "Streamlit"],
+    },
+    {
       name: "Smart CRM AI — Automated Support System",
       description:
         "Full-stack AI-powered customer support ticket management system. Automatically performs sentiment analysis, categorizes incoming tickets, and generates context-aware draft replies using Llama 3.1 via Groq API.",
