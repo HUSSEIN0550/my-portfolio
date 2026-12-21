@@ -6,7 +6,6 @@ export const siteConfig = {
   social: {
     email: "hoseindoghish@gmail.com",
     linkedin: "https://www.linkedin.com/in/hussein-dughaish-925276306",
-    twitter: "https://x.com",
     github: "https://github.com/HUSSEIN0550",
   },
   aboutMe:
